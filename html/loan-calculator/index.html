@@ -1,0 +1,12 @@
+<!-- Loan Calculator · Motionmart · Reckon pack · © 2026 Motionmart. MIT License. -->
+<!-- Put loan-calculator.js next to this file. Works in any page, no build step. -->
+<div id="loan-calculator"></div>
+
+<script type="module">
+  import { createLoanCalculator } from './loan-calculator.js';
+
+  const el = document.getElementById('loan-calculator');
+  const api = createLoanCalculator(el, {  });
+  // api.destroy() removes it again.
+  // Recolor (default #72b4bb): set --reckon-accent and --reckon-ink on any parent.
+</script>

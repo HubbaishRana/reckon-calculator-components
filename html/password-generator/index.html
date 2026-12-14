@@ -1,0 +1,12 @@
+<!-- Password Generator · Motionmart · Reckon pack · © 2026 Motionmart. MIT License. -->
+<!-- Put password-generator.js next to this file. Works in any page, no build step. -->
+<div id="password-generator"></div>
+
+<script type="module">
+  import { createPasswordGenerator } from './password-generator.js';
+
+  const el = document.getElementById('password-generator');
+  const api = createPasswordGenerator(el, {  });
+  // api.destroy() removes it again.
+  // Recolor (default #72b4bb): set --reckon-accent and --reckon-ink on any parent.
+</script>

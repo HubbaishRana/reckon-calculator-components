@@ -1,0 +1,19 @@
+/*! Reckon · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./reckon.css";
+ * The pack colours become Tailwind colours (bg-reckon-accent, text-reckon-ink, border-reckon-accent/40 ...),
+ * and changing them here recolours every Reckon component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'reckon-accent': 'var(--reckon-accent)', 'reckon-ink': 'var(--reckon-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-reckon-accent: #72b4bb;
+  --color-reckon-ink: #0b2629;
+}
+
+@layer base {
+  :root {
+    --reckon-accent: var(--color-reckon-accent);
+    --reckon-ink: var(--color-reckon-ink);
+  }
+}

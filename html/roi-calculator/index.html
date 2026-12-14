@@ -1,0 +1,12 @@
+<!-- Roi Calculator · Motionmart · Reckon pack · © 2026 Motionmart. MIT License. -->
+<!-- Put roi-calculator.js next to this file. Works in any page, no build step. -->
+<div id="roi-calculator"></div>
+
+<script type="module">
+  import { createRoiCalculator } from './roi-calculator.js';
+
+  const el = document.getElementById('roi-calculator');
+  const api = createRoiCalculator(el, {  });
+  // api.destroy() removes it again.
+  // Recolor (default #72b4bb): set --reckon-accent and --reckon-ink on any parent.
+</script>

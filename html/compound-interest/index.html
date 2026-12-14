@@ -1,0 +1,12 @@
+<!-- Compound Interest · Motionmart · Reckon pack · © 2026 Motionmart. MIT License. -->
+<!-- Put compound-interest.js next to this file. Works in any page, no build step. -->
+<div id="compound-interest"></div>
+
+<script type="module">
+  import { createCompoundInterest } from './compound-interest.js';
+
+  const el = document.getElementById('compound-interest');
+  const api = createCompoundInterest(el, {  });
+  // api.destroy() removes it again.
+  // Recolor (default #72b4bb): set --reckon-accent and --reckon-ink on any parent.
+</script>
